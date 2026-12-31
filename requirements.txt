@@ -1,0 +1,8 @@
+streamlit==1.67.0
+bcrypt
+pypdf
+python-docx
+requests
+joblib
+scikit-learn
+pandas
